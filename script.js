@@ -1,12 +1,13 @@
-const imagenes = [
-    "img/Primer trasvasado(primera vez).jpg",
+const imagenes = [ 
+    "img/Primer trasvasado (primera vez).jpg",
     "img/Proceso trasvasado (antes).png",
-    "img/Degustación de primer trasvasado ah.png",
+    
     "img/Fermentando.jpg",
     "img/Fermentación HM-Naranja.jpg",
     "img/inicio trasvasado HM naranja.png",
     "img/Trasvasado final (mejor).png",
-    "img/Laque mejor me salió.png"
+    "img/Laque mejor me salió.png",
+    "img/Producto mas reciente.png"
 ];
 
 let indice = 0;
