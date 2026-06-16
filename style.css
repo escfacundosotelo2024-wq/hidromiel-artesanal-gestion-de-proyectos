@@ -8,6 +8,8 @@ body{
     font-family: 'Arial', sans-serif;
     background-color: #f5e6c8;
     color: #333;
+
+    padding-top: 100px; /* Para evitar que el contenido quede oculto detrás del navbar */
 }
 
 /*navbar*/
@@ -15,6 +17,16 @@ header{
     background-color: #5c3b1e;
     color: #fff;
     padding: 20px;
+    text-align: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 100%;
+
+    z-index: 1000;
+
+    transition: transform 0.3s ease;
 }
 
 nav{
@@ -171,27 +183,67 @@ nav a:hover{
 
 .slider img{
     width: 800px;
+    max-width: 100%;
     height: 500px;
     object-fit: contain;
     border-radius: 10px;
     transition: transform 0.3s ease;
-    max-width: 100%;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-}   
-.slider img:hover{
-    transform: scale(1.05);
-    transition: transform 0.3s ease;
+    transform-origin: center top;
 }
 
-.contenido-slider{
-    max-width: 600px;
-    margin: 20px auto;
-    text-align: center;
+.slider img:hover{
+    transform: scale(1.03);
 }
 
 #descripcion{
-    font-size: 1.2em;
-    color: #555;
+    margin-top: 20px;
+}
+
+/*btn subir*/
+.btn-arriba{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    width: 50px;
+    height: 50px;
+
+    background-color: gold;
+    color: black;
+
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Mostrar el botón cuando se hace scroll hacia abajo */
+.btn-arriba.visible{
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Efecto hover para el botón */
+.btn-arriba:hover{
+    background-color: #ffd700;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/*scroll suave*/
+html{
+    scroll-behavior: smooth;
 }
 
 /*footer*/

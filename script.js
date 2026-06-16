@@ -80,3 +80,29 @@ function anterior() {
 
     }, 300);
 }
+
+let ultimaPosicion = window.scrollY;
+
+const header = document.querySelector("header");
+const btnArriba = document.getElementById("btn-arriba");
+
+window.addEventListener("scroll", () => {
+
+    let posicionActual = window.scrollY;
+
+    /* Mostrar u ocultar el botón de subir */
+    if (posicionActual < ultimaPosicion) {
+        header.style.transform = "translateY(0)";
+    } else {
+        header.style.transform = "translateY(-100%)";
+    }
+
+    ultimaPosicion = posicionActual;
+
+    /* Mostrar el botón de subir al hacer scroll hacia abajo */
+    if (window.scrollY > 300) {
+        btnArriba.classList.add("visible");
+    } else {
+        btnArriba.classList.remove("visible");
+    }
+});
