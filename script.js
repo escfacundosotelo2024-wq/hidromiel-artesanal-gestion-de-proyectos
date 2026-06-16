@@ -100,7 +100,7 @@ window.addEventListener("scroll", () => {
     ultimaPosicion = posicionActual;
 
     /* Mostrar el botón de subir al hacer scroll hacia abajo */
-    if (window.scrollY > 300) {
+    if (window.scrollY > 270) {
         btnArriba.classList.add("visible");
     } else {
         btnArriba.classList.remove("visible");

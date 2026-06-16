@@ -15,14 +15,14 @@ body{
 /*navbar*/
 header{
     background-color: #5c3b1e;
-    color: #fff;
+    color: black;
     padding: 20px;
     text-align: center;
 
     position: fixed;
     top: 0;
     left: 0;
-    right: 100%;
+    width: 100%;
 
     z-index: 1000;
 
