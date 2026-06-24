@@ -1,31 +1,31 @@
 
 const imagenes = [
     {
-        src:"img/Ingredientes-puestos.jpg",
+        src:"imgs/Ingredientes-puestos.jpg",
         descripcion: "Ingredientes puestos en el bidón para comenzar la fermentación."
     },
     {
-        src: "img/Primer trasvasado (primera vez).jpg",
+        src: "imgs/Primer trasvasado (primera vez).jpg",
         descripcion: "Primer trasvasado para separar sedimentos y mejorar la claridad."
     },
     {
-        src: "img/Fermentación HM-Naranja.jpg",
+        src: "imgs/Fermentación HM-Naranja.jpg",
         descripcion: "Fermentación del hidromiel de naranja."
     },
     {
-        src: "img/inicio trasvasado HM naranja.png",
+        src: "imgs/inicio trasvasado HM naranja.png",
         descripcion: "Inicio del trasvasado del hidromiel de naranja."
     },
     {
-        src: "img/Trasvasado final (mejor).png",
+        src: "imgs/Trasvasado final (mejor).png",
         descripcion: "Trasvasado final previo al embotellado."
     },
     {
-        src: "img/Laque mejor me salió.png",
+        src: "imgs/Laque mejor me salió.png",
         descripcion: "Producto final listo para degustar."
     },
     {
-        src: "img/Producto mas reciente.png",
+        src: "imgs/Producto mas reciente.png",
         descripcion: "Lote mas reciente elaborado de forma artesanal."
     }
 ];

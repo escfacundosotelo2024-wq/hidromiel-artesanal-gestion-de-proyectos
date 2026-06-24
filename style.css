@@ -147,19 +147,28 @@ nav a:hover{
 }
 
 /*pasos*/
-.contenedor-pasos{
-    max-width: 700px;
-    margin: 0 auto;
-    text-align: left;
-}
-
-.pasos{
+.paso{
     background-color: white;
-    margin-bottom: 20px;
-    padding: 20px;
-    border-left: 5px solid goldenrod;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 25px;
+
+    border-left: 6px solid goldenrod;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    transition: transform 0.3s ease;
 }
 
+.paso:hover{
+    transform: translateY(-5px);
+}
+
+.paso h3{
+    color: #5c3b1e;
+    margin-bottom: 10px;
+}
 
 /*slider imagenes*/
 .slider{
