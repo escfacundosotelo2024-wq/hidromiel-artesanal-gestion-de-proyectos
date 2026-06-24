@@ -6,7 +6,8 @@
     <title>Hidromiel Artesanal</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="inicio">
+    
     <header>
         <!-- Metemos el h1 adentro del nav para que el flex layout funcione limpio -->
         <nav>
@@ -14,8 +15,8 @@
             <ul>
                 <li><a href="#que-es">Qué es</a></li>
                 <li><a href="#ingredientes">Ingredientes</a></li>
-                <li><a href="#pasos">Pasos</a></li>
-                <li><a href="#tipos">Tipos</a></li>
+                <li><a href="#paso">Pasos de Elaboración</a></li>
+                <li><a href="#tipos">Tipos de Hidromiel</a></li>
             </ul>
         </nav>
     </header>
@@ -24,8 +25,12 @@
     <section class="hero">
         <div class="contenido-hero">
             <h2>Descubre el arte de la hidromiel</h2>
-            <p>Una bebida milenaria hecha a base de miel fermentada.</p>
-            <a href="#pasos" class="boton-hero">Ver Pasos para Hacer Hidromiel</a>
+            
+            <p>
+                Una bebida milenaria hecha a base de miel fermentada.
+            </p>
+
+            <a href="#paso" class="btn">Ver Pasos para Hacer Hidromiel</a>
         </div>
     </section>
 
@@ -64,37 +69,76 @@
     </section>
 
     <!-- Pasos para elaborarla -->
-    <section id="pasos" class="seccion">
+    <section id="paso" class="seccion">
         <h2>Pasos para hacer hidromiel</h2>
+
+        <p class="nota">
+            <strong>Importante:</strong> Existen diferentes métodos para elaborar hidromiel artesanal. Los pasos descritos a
+            continuación corresponden a un procedimiento básico y pueden variar según la receta,
+            los ingredientes utilizados y las preferencias del productor.
+        </p>
+
+        <div class="paso">
+            <h3>Paso 1: Desinfección</h3>
+            <p>
+                Limpia y desinfecta el recipiente de fermentación, las botellas y los utensilios que
+                utilizarás. Una correcta higiene es fundamental para evitar contaminaciones.
+            </p>
+        </div>
+
+        <div class="paso">
+            <h3>Paso 2: Preparar la mezcla</h3>
+            <p>Añade el agua, la miel y la levadura al recipiente de fermentación. Durante los primeros días, la actividad de la
+                levadura ayudará a integrar los ingredientes de forma natural.
+            </p>
+        </div>
         
-        <div class="contenedor-pasos">
-            <p class="nota">
-            <strong>Importante:</strong> Existen diferentes métodos para elaborar hidromiel artesanal.</p> 
-            <p>Los pasos descritos a continuación corresponden a un procedimiento básico y pueden variar según la receta, los ingredientes utilizados y las preferencias del productor.</p>
-            
-            <div class="paso">
-            <h3>Paso 0: Desinfección</h3>
-            <p>Limpia y desinfecta el recipiente de fermentación, las botellas y los utensilios que utilizarás. Una correcta higiene es fundamental para evitar contaminaciones.</p>
-            </div>
-        
-            <div class="pasos">  
-                <h3>Paso 1: Preparar la mezcla</h3>
-                <p>Añade el agua, la miel y la levadura al recipiente de fermentación.</p>
-                <p>Durante los primeros días, la actividad de la levadura ayudará a integrar los ingredientes de forma natural.</p>
-            </div>
-            
-            <div class="paso">
-                <h3>Paso 2: Fermentación</h3>
-                <p>Manten el recipiente parcialmente cerrado y dejalo reposar en un lugar fresco y oscuro durante varias semanas.</p>
-                <p>Durante este tiempo, la levadura convertirá los azúcares de la miel en alcohol.</p>
-            </div>
-           
-            <div class="pasos">
-                <h3>Paso 3: Envasado</h3>
-                <p>Una vez que la fermentación esté completa, envasa la hidromiel en botellas limpias y selladas para su conservación y posterior consumo.</p>
-            </div>
+        <div class="paso">
+            <h3>Paso 3: Fermentación</h3>
+            <p>
+                Manten el recipiente parcialmente cerrado y dejalo reposar en un lugar fresco y oscuro durante varias semanas.
+                Durante este tiempo, la levadura convertirá los azúcares de la miel en alcohol. 
+            </p>
+        </div>
+
+        <div class="paso">
+            <h3>Paso 4: Envasado</h3>
+            <p>Una vez que la fermentación esté completa, envasa la hidromiel en botellas limpias y selladas para su conservación y posterior consumo.</p>
         </div>
     </section>
+
+    <section id="galeria" class="seccion">
+        <h2>Galería del proceso</h2>
+        
+        <p>
+            A continuación, se muestran imágenes del proceso de elaboración de hidromiel artesanal, desde la preparación de los ingredientes hasta el resultado final.
+        </p>
+        
+        <div class="slider">
+            <button class="btn-slider" onclick="anterior()">
+            ❮
+            </button>
+        
+        <div class="contenido-slider">
+            <img
+                id="imagen"
+                src="imgs/Ingredientes-puestos.jpg"
+                alt="Ingredientes para elaborar hidromiel">
+
+                <p id="descripcion">
+                  Ingredientes puestos en el bidón para comenzar la fermentación.
+                 </p>
+        </div> 
+        
+        <button class="btn-slider" onclick="siguiente()">
+           ❯
+        </button>
+
+    </div>
+
+    </section>
+
+        
 
     <!-- Tipos de Hidromiel -->
     <section id="tipos" class="seccion">
@@ -119,5 +163,11 @@
     <footer>
         <p>Trabajo Práctico GitHub - Hidromiel Artesanal.</p>
     </footer>
+    
+    <a href="#inicio" id="btn-arriba" class="btn-arriba">↑</a>
+    
+    <script src="script.js"></script>
+
+    
 </body>
 </html>
