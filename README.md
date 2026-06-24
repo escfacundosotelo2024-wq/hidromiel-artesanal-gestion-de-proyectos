@@ -10,6 +10,7 @@ Tecnologías
 -----------
 - HTML: Se utilizó para armar toda la estructura del sitio. Incluye un encabezado (`header`) con el menú de navegación, una sección de bienvenida (`hero`) con título, descripción y botón, secciones ordenadas con identificadores específicos (`que-es`, `ingredientes`, `pasos`, `tipos`), y tarjetas (`.cards` y `.card`) para organizar visualmente los ingredientes y las variedades de hidromiel.
 - CSS: Se aplicó para controlar la apariencia completa de la web. Usamos un color de fondo principal crema (`#f5e6c8`), encabezado y pie de página en marrón oscuro (`#5c3b1e`), una imagen de fondo en la sección de bienvenida, estilos de tarjetas con fondo blanco, sombras y bordes redondeados, y un botón destacado en color dorado.
+- JavaScript: Se utilizó para agregar interactividad al sitio. Se implementó un slider de imágenes que permite recorrer las distintas fotografías del proceso de elaboración mediante botones de navegación. También se agregaron descripciones dinámicas para cada imagen, animaciones al cambiar de fotografía y funcionalidades relacionadas con el desplazamiento de la página, como ocultar y mostrar automáticamente la barra de navegación y visualizar el botón para volver al inicio.
 
 Integrantes y roles
 -------------------
